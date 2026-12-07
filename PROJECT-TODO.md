@@ -21,3 +21,12 @@ Extend the existing Red Hill collection beyond the finished samples and process 
 - [ ] Match existing copies by file hash. Link each design to its finished sample or test where the relationship is documented.
 - [ ] Add the design previews to the local Red Hill collection with descriptive names and source credits. Verify they are searchable and open in the Lab.
 - [ ] If a public selection is requested, review the exact previews and credits before adding their IDs to the public showcase allowlist.
+
+## CNC and laser illustrations
+
+Collect the existing illustrations from every CNC and laser project for the Lab's Laser & CNC collection.
+
+- [ ] Inventory artwork and design proofs, jig and fixture drawings, placement diagrams, toolpath and perimeter illustrations, numbered test grids, and before-and-after result comparisons across the CNC and laser project folders.
+- [ ] Match duplicate exports by file hash and retain meaningful revisions. Record the project, source file, revision, material and whether each illustration shows a plan, a simulation or a physical result.
+- [ ] Add searchable display previews with links back to their sources and the matching job or result when available. Keep Red Hill's canonical illustrations with Red Hill and cross-reference them from Laser & CNC.
+- [ ] Verify the illustrations in the local Explorer and Grid. If a public selection is requested, verify the approved previews in the public build and its collection menu.
