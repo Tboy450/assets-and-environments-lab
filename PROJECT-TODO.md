@@ -11,3 +11,13 @@
 - [ ] Merge/publish Rocket Run to GitHub Pages if a GitHub-hosted playable URL is desired. The public source branch already exists.
 - [ ] Add source-to-preview editing, asset notes/readiness and explicit Blender/Houdini conversion jobs.
 - [ ] Continue the separate game integration plan without modifying Swarmfall’s current lab through this workspace.
+
+## Red Hill design and logo collection
+
+Extend the existing Red Hill collection beyond the finished samples and process photos. Complete this as a later intake.
+
+- [ ] Inventory the logo and wordmark variants, crest artwork, business card layouts, packaging and label designs, and artwork prepared for tin lids, jars, and slate.
+- [ ] Identify the current design in each family and record any earlier versions with their material, intended use, and revision where known.
+- [ ] Match existing copies by file hash. Link each design to its finished sample or test where the relationship is documented.
+- [ ] Add the design previews to the local Red Hill collection with descriptive names and source credits. Verify they are searchable and open in the Lab.
+- [ ] If a public selection is requested, review the exact previews and credits before adding their IDs to the public showcase allowlist.
